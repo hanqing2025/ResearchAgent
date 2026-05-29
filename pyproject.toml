@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "research-agent"
+version = "0.1.0"
+description = "CLI tool for fetching, filtering, and summarizing top-conference research papers."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "anthropic>=0.40.0",
+  "beautifulsoup4>=4.12.0",
+  "httpx>=0.27.0",
+  "numpy>=1.26.0",
+  "openai>=1.50.0",
+  "python-dotenv>=1.0.0",
+  "pyyaml>=6.0.0",
+  "rich>=13.7.0",
+  "tenacity>=8.2.0",
+  "voyageai>=0.3.0",
+]
+
+[project.scripts]
+research-agent = "research_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["research_agent*"]

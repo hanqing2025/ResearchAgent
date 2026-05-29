@@ -1,0 +1,90 @@
+neurips-2024:
+  name: "NeurIPS 2024"
+  fetcher: openreview
+  params:
+    venue_id: "NeurIPS.cc/2024/Conference"
+    year: 2024
+
+iclr-2025:
+  name: "ICLR 2025"
+  fetcher: openreview
+  params:
+    venue_id: "ICLR.cc/2025/Conference"
+    year: 2025
+
+icml-2024:
+  name: "ICML 2024"
+  fetcher: openreview
+  enrich_with: semantic_scholar
+  params:
+    venue_id: "ICML.cc/2024/Conference"
+    dblp_stream: "conf/icml"
+    year: 2024
+
+acl-2024:
+  name: "ACL 2024"
+  fetcher: acl_anthology
+  params:
+    venue: "acl"
+    year: 2024
+
+emnlp-2024:
+  name: "EMNLP 2024"
+  fetcher: acl_anthology
+  params:
+    venue: "emnlp"
+    year: 2024
+
+naacl-2024:
+  name: "NAACL 2024"
+  fetcher: acl_anthology
+  params:
+    venue: "naacl"
+    year: 2024
+
+usenix-sec-2024:
+  name: "USENIX Security 2024"
+  fetcher: usenix
+  params:
+    slug: "usenixsecurity24"
+    year: 2024
+
+ndss-2024:
+  name: "NDSS 2024"
+  fetcher: dblp
+  enrich_with: semantic_scholar
+  params:
+    dblp_stream: "conf/ndss"
+    year: 2024
+
+ccs-2024:
+  name: "ACM CCS 2024"
+  fetcher: dblp
+  enrich_with: semantic_scholar
+  params:
+    dblp_stream: "conf/ccs"
+    year: 2024
+
+sp-2024:
+  name: "IEEE S&P 2024"
+  fetcher: dblp
+  enrich_with: semantic_scholar
+  params:
+    dblp_stream: "conf/sp"
+    year: 2024
+
+issta-2024:
+  name: "ISSTA 2024"
+  fetcher: dblp
+  enrich_with: semantic_scholar
+  params:
+    dblp_stream: "conf/issta"
+    year: 2024
+
+ase-2024:
+  name: "ASE 2024"
+  fetcher: dblp
+  enrich_with: semantic_scholar
+  params:
+    dblp_stream: "conf/kbse"
+    year: 2024

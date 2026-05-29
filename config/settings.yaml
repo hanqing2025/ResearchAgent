@@ -1,0 +1,16 @@
+llm:
+  provider: openai
+  model: "gpt-5.5"
+  max_tokens: 2000
+  concurrency: 1
+
+embedding:
+  provider: local_hash
+  model: local-hash-v1
+  batch_size: 64
+
+cache:
+  sqlite_path: cache/papers.db
+
+output:
+  dir: output
